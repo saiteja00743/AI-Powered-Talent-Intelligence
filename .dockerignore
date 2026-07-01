@@ -1,0 +1,36 @@
+# Git
+.git
+.gitignore
+
+# Large data files (do NOT bundle in image)
+*.jsonl
+candidates.jsonl
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv
+venv
+env
+
+# IDE / OS
+.vscode
+.idea
+*.DS_Store
+Thumbs.db
+
+# Docs / extra submission files
+*.docx
+*.xlsx
+*.yaml
+*.md
+submission*.csv
+sample_submission*.csv
+
+# Test / validation scripts
+validate_submission.py
